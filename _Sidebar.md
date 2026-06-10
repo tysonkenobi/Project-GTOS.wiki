@@ -1,6 +1,8 @@
 ### **ɸ GT-OS Wiki Navigation ɸ**
 ---
 
-ᵠ [[GT‐OS: Geometric Topology ‐ Operating System]]
+ᵠ [[HOME]]
+
+ᵠ [[Phase 5]]
 
 ᵠ [[Archive: Phase 1 ‐ 4]]
