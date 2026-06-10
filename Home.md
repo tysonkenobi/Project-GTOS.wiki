@@ -12,7 +12,7 @@ Welcome to the official technical Wiki for **Project-GTOS**. This documentation 
 ---
 
 ### ɸ Research & Philosophy Quick Links
-* Whitepaper Ideation: [[xyz]]
+* Whitepaper Ideation: [[Whitepaper Sandbox]]
 * Core Boundary Equations: [[Boundary Field Equation Overview]]
 * Philosophical Framework: [[Philosophical Corner]]
 
