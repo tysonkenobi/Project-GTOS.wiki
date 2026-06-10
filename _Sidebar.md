@@ -3,6 +3,6 @@
 
 ᵠ [[HOME]]
 
-  *  ᵠ [[GT‐OS: Phase 5]]
+  *   [[GT‐OS: Phase 5]]
 
-       *  ᵠ [[Archive: Phase 1 ‐ 4]]
+       *   [[Archive: Phase 1 ‐ 4]]
