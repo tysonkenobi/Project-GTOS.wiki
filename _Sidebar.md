@@ -1,4 +1,4 @@
-### **ɸ GT-OS Wiki Navigation ɸ**
+### **ɸ GT-OS Wiki Navigation **
 ---
 
 ᵠ [[HOME]]
