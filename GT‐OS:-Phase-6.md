@@ -8,7 +8,7 @@ Welcome to the development hub for the Geometric Topology Operating System (GT-O
 *Goal: Bridge the interface walls by refactoring the main executive and shell loops to route all token workflows directly through the unpadded HAL register bus, eliminating legacy OS subprocess overhead.*
 
 ## 6.1 Kernel Bus Integration
-* [ ]**Subsystem Wiring**: Refactor `gtos_kernel_main.py` to intercept raw data streams and map incoming payload variables directly into the 18-byte registers defined in `gtos_hardware_accelerator.py`.
+* [x]**Subsystem Wiring**: Refactor `gtos_kernel_main.py` to intercept raw data streams and map incoming payload variables directly into the 18-byte registers defined in `gtos_hardware_accelerator.py`.
 * [ ]**Hardware Interrupt Mapping**: Replace high-level Python `try/except` software traps with simulated hardware exception vectors. Route `ZeroDivisionError` and `BOUNDS_VIOLATION_DETECTED` events straight onto the `GTOSRegisterMap` interrupt handlers (`0x000000A0` and `0x000000B0`).
 * [ ]**Double-Blind Verification Script**: `gtos_bus_integration_test.py` — Deliberately floods the kernel executive with invalid tokens and arithmetic faults to confirm that the hardware status flags trip on the exact byte boundaries.
 
