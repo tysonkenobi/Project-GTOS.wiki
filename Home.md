@@ -18,4 +18,3 @@ Welcome to the official technical Wiki for **Project-GTOS**. This documentation 
 * Math2Py Library: [[Math2Py]]
 
 ---
-*Use the custom sidebar navigation to jump between specific engineering scripts, dataset ingestion benchmarks, and kinematic motion graphics visualizations.*
