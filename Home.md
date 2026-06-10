@@ -4,15 +4,15 @@ Welcome to the official technical Wiki for **Project-GTOS**. This documentation 
 
 ---
 
-### 🗺️ Project Milestones Overview
+### ɸ Project Milestones Overview
 
-* **Phase 1 - 4:** [[Archive: Phase 1 ‐ 4]]
-* **Phase 5:** 
+* **Phase 1 - 4:**  [[Archive: Phase 1 ‐ 4]]
+* **Phase 5:**  [[GT‐OS: Phase 5]]
 
 ---
 
-### 📖 Research & Philosophy Quick Links
-* Deep Dive Architecture: [[GT-OS: Geometric Topology - Operating System]]
+### ɸ Research & Philosophy Quick Links
+* Whitepaper Ideation: [[xyz]]
 * Core Boundary Equations: [[Boundary Field Equation Overview]]
 * Philosophical Framework: [[Philosophical Corner]]
 
