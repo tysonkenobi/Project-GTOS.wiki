@@ -10,7 +10,7 @@ Welcome to the development hub for the Geometric Topology Operating System (GT-O
 ## 6.1 Kernel Bus Integration
 * [x] **Subsystem Wiring**: Refactor `gtos_kernel_main.py` to intercept raw data streams and map incoming payload variables directly into the 18-byte registers defined in `gtos_hardware_accelerator.py`.
 * [x] **Hardware Interrupt Mapping**: Replace high-level Python `try/except` software traps with simulated hardware exception vectors. Route `ZeroDivisionError` and `BOUNDS_VIOLATION_DETECTED` events straight onto the `GTOSRegisterMap` interrupt handlers (`0x000000A0` and `0x000000B0`).
-* [ ] **Double-Blind Verification Script**: `gtos_bus_integration_test.py` — Deliberately floods the kernel executive with invalid tokens and arithmetic faults to confirm that the hardware status flags trip on the exact byte boundaries.
+* [x] **Double-Blind Verification Script**: `gtos_bus_integration_test.py` — Deliberately floods the kernel executive with invalid tokens and arithmetic faults to confirm that the hardware status flags trip on the exact byte boundaries.
 
 ## 6.2 Low-Latency Driver Swap
 * [ ]  **Process Fork Elimination**: Completely strip out `subprocess.run` and `ollama run` string block allocations from `gtos_ai_driver.py`. 
