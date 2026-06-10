@@ -6,7 +6,7 @@ Welcome to the official technical Wiki for **Project-GTOS**. This documentation 
 
 ### 🗺️ Project Milestones Overview
 
-* **Phase 1 - 4:** [[Archive: Phase 1 - 4|Mathematical Foundations & Vector Core]]
+* **Phase 1 - 4:** [[Archive: Phase 1 ‐ 4]]
 * **Phase 5:** 
 
 ---
