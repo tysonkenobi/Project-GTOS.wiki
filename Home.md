@@ -1,4 +1,4 @@
-# 🌀 Geometric Topology Operating System (GT-OS)
+# ɸ Geometric Topology Operating System (GT-OS)
 
 Welcome to the official technical Wiki for **Project-GTOS**. This documentation suite tracks the engineering milestones, mathematical formulations, and experimental frameworks driving the development of a spatial, harmonic data kernel.
 
@@ -6,10 +6,7 @@ Welcome to the official technical Wiki for **Project-GTOS**. This documentation 
 
 ### 🗺️ Project Milestones Overview
 
-* **Phase 1:** [[GT-OS: Phase 1 - 4|Mathematical Foundations & Vector Core]]
-* **Phase 2:** [[GT-OS: Phase 1 - 4|Token Mapping & AI Grounding Layer]]
-* **Phase 3:** [[GT-OS: Phase 1 - 4|The "Golden Hard Drive" Simulation]]
-* **Phase 4:** [[GT-OS: Phase 1 - 4|Advanced Shell Environment & Core Expansion]]
+* **Phase 1 - 4:** [[Archive: Phase 1 - 4|Mathematical Foundations & Vector Core]]
 * **Phase 5:** 
 
 ---
