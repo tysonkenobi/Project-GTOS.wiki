@@ -3,6 +3,7 @@
 
 ᵠ [[HOME]]
   *   [[Boundary Field Equation Overview]]
+  *   [[Whitepaper Sandbox]]
   *   [[GT‐OS: Phase 5]]
 
        *   [[Archive: Phase 1 ‐ 4]]
