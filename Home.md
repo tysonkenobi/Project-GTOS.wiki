@@ -15,6 +15,7 @@ Welcome to the official technical Wiki for **Project-GTOS**. This documentation 
 * Whitepaper Ideation: [[Whitepaper Sandbox]]
 * Core Boundary Equations: [[Boundary Field Equation Overview]]
 * Philosophical Framework: [[Philosophical Corner]]
+* Math2Py Library: [[Math2Py]]
 
 ---
 *Use the custom sidebar navigation to jump between specific engineering scripts, dataset ingestion benchmarks, and kinematic motion graphics visualizations.*
