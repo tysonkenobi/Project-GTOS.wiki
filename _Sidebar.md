@@ -4,7 +4,7 @@
 ᵠ [[HOME]]
   *   [[Boundary Field Equation Overview]]
   *   [[Whitepaper Sandbox]]
-  *   [[GT‐OS: Phase 5]]
+  *   [[GT‐OS: Phase 6]]
 
        *   [[Archive: Phase 1 ‐ 5]]
   *   [[Philosophical Corner]]
