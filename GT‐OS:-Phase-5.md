@@ -22,9 +22,9 @@ Welcome to the development hub for the Geometric Topology Operating System (GT-O
 
 ## 5.3 Bare-Metal AI Driver Abstraction
 
-*  [ ] Standardize how the gtos_ai_driver.py communicates with open-weights LLMs across different compute environments.
-*  [ ] gtos_hal_ai_compute.py: An abstract compute driver interface that handles raw unified memory allocations (like Apple Silicon Unified Memory or CUDA Unified Memory) for prompt streaming.
-*  [ ] gtos_hal_ai_audit.py — Executes conversational smoke tests to prove the HAL can sustain continuous token routing without leaking local RAM registers.
+*  [x] Standardize how the gtos_ai_driver.py communicates with open-weights LLMs across different compute environments.
+*  [x] gtos_hal_ai_compute.py: An abstract compute driver interface that handles raw unified memory allocations (like Apple Silicon Unified Memory or CUDA Unified Memory) for prompt streaming.
+*  [x] gtos_hal_ai_audit.py — Executes conversational smoke tests to prove the HAL can sustain continuous token routing without leaking local RAM registers.
 ---
 
 
