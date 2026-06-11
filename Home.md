@@ -7,7 +7,7 @@ Welcome to the official technical Wiki for **Project-GTOS**. This documentation 
 ### ɸ Project Milestones Overview
 
 * **COMPLETED (Phase 1 - 5):**  [[Archive: Phase 1 ‐ 5]]
-* **CURRENT (Phase 6):**  [[GT‐OS: Phase 6]]
+* **CURRENT (Phase 6):**  [[GT‐OS: Phase 6 ‐ 10]]
 
 ---
 
