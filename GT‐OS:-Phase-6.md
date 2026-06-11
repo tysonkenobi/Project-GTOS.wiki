@@ -31,6 +31,6 @@ Welcome to the development hub for the Geometric Topology Operating System (GT-O
 * Phase 4 Completion: 100%
 * Phase 5 Completion: 100%
 * Phase 6 Completion: 070%
-* Target Milestone: Wire Bus Integration (`bus test`).
+* Target Milestone: Live Streaming Terminal Loop
 
 
