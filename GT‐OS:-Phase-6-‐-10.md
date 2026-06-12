@@ -86,7 +86,7 @@ Welcome to the central architectural hub for the Geometric Topology Operating Sy
 
 *   **[ ] 10.1 Assembly Bootstrap & IDT Integration**
     *   *Execution*: Write a minimal x86_64 or ARM64 assembly bootloader to handle CPU initialization, configure protected memory modes, and replace the register map simulator with a physical hardware Interrupt Descriptor Table (IDT) that physically wires raw arithmetic exceptions (like a hardware zero-division fault) to your Golden Ratio vectors.
-    *   *Artifacts*: Bare-metal `bootloader.asm` and raw IDT configurations.
+    *   *Artifacts*: Bare-metal `bootloader.asm` and raw IDT configurations along with QEMU testing.
     *   *Verification*: Cold booting target computer hardware directly into the un-fudged micro-kernel container.
 
 *   **[ ] 10.2 Freestanding Graphical Shell Terminal Execution**
