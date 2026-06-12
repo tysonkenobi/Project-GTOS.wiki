@@ -54,17 +54,17 @@ Welcome to the central architectural hub for the Geometric Topology Operating Sy
 
 ### Phase 8: Unified Crate Structuring & Library Compilation
 **Status**: 000% INCOMPLETE  
-**Goal**: Transition from compiling loose modules via freestanding path attributes to establishing a single, highly optimized binary library crate that unifies AI workflows and general desktop file tasks.
+**Goal**: Transition from loose files and freestanding path attributes to a single, highly optimized binary library crate tree that unifies Layers 1 through 4 under an absolute zero-warning compilation profile.
 
 *   **[ ] 8.1 Monolithic Crate Architecture Integration**
     *   *Execution*: Assembly of `core/lib.rs` as the centralized kernel workspace root. Relocate the root `#![no_std]` attribute to this file to instantly drop the structural file warnings down to absolute zero.
     *   *Artifacts*: Complete consolidation of `core/` subdirectory routing.
     *   *Verification*: Successful full-crate standard check compilation pass.
 
-*   **[ ] 8.2 Dynamic Link Exporting & Host Interfacing**
-    *   *Execution*: Target the compilation profile to output a permanent, bare-metal native dynamic or static library binary blob, then refactor the fallback Python simulator on the `main` branch to interface with this compiled binary via zero-copy data passing.
-    *   *Artifacts*: Compilation output of `.a` / `.so` / `.dylib` system binaries.
-    *   *Verification*: Python execution benchmarks proving external software can read and write to the 513-byte token buffers at full native speed.
+*   **[ ] 8.2 Static Bare-Metal Target Lock**
+    *   *Execution*: Reconfigure the compilation target to generate a permanent, native static library binary blob (.a / .lib), dropping all dynamic linking routines, and prepare the core modules for full integration with the bare-metal boot entry point.
+    *   *Artifacts*: Standalone, hardware-ready .a binary compilation output.
+    *   *Verification*: Cross-compiler zero-undefined-symbol validation check.
 
 ### Phase 9: Physical Hardware Binding & Direct Memory Access (DMA)
 **Status**: 000% INCOMPLETE  
