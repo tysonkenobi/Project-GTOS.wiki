@@ -10,7 +10,7 @@ Welcome to the central architectural hub for the Geometric Topology Operating Sy
 > 2. **Strict Memory Isolation**: No heap allocations, no string formatting blocks, no garbage collection, and strict `#![no_std]` compliance.
 > 3. **The 11-Byte Prime Bus Barrier**: Layer 1 features a rigid 11-byte packed `GTOSAcceleratorControlBlock` tracking entropy, variance, and the 1-byte `phase_velocity_link` wave-continuum acoustic coupler.
 >4. **The 517-Byte Buffer Alignment**: Layer 2 implements an unfragmented 517-byte GTOSUnifiedTokenBuffer holding a 509-byte raw text payload arena. It is a perfect geometric Lucas multiple ($11 \times 47$), forcing the memory lanes to shed legacy padding overhead while maintaining perfect alignment with Layer 1 widths.
-> 5. **The 24-Byte FFI Translation Gate**: File 11 scales memory increments using the $1/\phi^2$ inverse square bridge multiplier, dropping an 8-byte geometric void into standard cache lines to allow instantaneous zero-copy file de-duplication and background metric logging.
+> 5. **The 24-Byte FFI Translation Gate**: scales memory increments using the $1/\phi^2$ inverse square bridge multiplier, dropping an 8-byte geometric void into standard cache lines to allow instantaneous zero-copy file de-duplication and background metric logging.
 > 6. **Mandatory Double-Blind Harnessing**: All verification testing requires a split evaluation architecture (Human Side: Raw ground truth answer key; AI Side: Shuffled multiple-choice array). The auditing AI must explicitly anchor to the layout, numbering schema, and snapshot vectors of previous layer harnesses when engineering any new test suites or cross-layer integration updates.
 
 ---
