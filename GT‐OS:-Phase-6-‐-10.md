@@ -90,7 +90,7 @@ ___
 
 ---
 
-### [ ] 10.1: QEMU Simulation Infrastructure & Target Cross-Compilation
+### [x] 10.1: QEMU Simulation Infrastructure & Target Cross-Compilation
 *   **Goal**: Establish a localized, isolated virtual silicon platform on the host machine to test raw machine instructions without risking physical hardware state faults.
 
 *   **Implementation Steps**:
