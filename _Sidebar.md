@@ -6,7 +6,7 @@
   *   [[Whitepaper Sandbox]]
   *   [[GT‐OS: Phase 6 ‐ 10]]
        
-       *   [[F]]
+       *   [[GTOS: Testing Blueprint]]
        *   [[Archive: Phase 1 ‐ 5]]
   *   [[Philosophical Corner]]
   *   [[Math2Py]]
