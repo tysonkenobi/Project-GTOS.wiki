@@ -11,4 +11,4 @@ This terminal serves as a live repository for raw, fluid, and concurrently devel
 
 ## Active Whitepaper Stream
 
-### [Click here to view all under construction Whitepapers](https://github.com/tysonkenobi/Project-GTOS/tree/experimental/Project-Arty/docs)
+### [Click here to view all under construction Whitepapers](https://github.com/tysonkenobi/Project-GTOS/tree/experimental/archive/Project-Arty/docs)
