@@ -3,6 +3,7 @@
 
 ᵠ [[HOME]]
   *   [[Boundary Field Equation Overview]]
+  *   [Golden Dual Manifold]
   *   [[Whitepaper Sandbox]]
   *   [[GT‐OS: Phase 6 ‐ 10]]
        
