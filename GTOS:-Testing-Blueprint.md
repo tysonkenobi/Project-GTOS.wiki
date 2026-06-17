@@ -41,7 +41,7 @@ The Conductor (system linker and orchestrator) acts as the bridge between raw ha
 *   **Metrics Tracked**: Validates that all newly added structural symbols resolve perfectly, checks for overlapping section assignments, and catches layout sizing or constraint violations.
 *   **Output Path**: Streams data straight to the host terminal monitor, rendering the standard anti-drift double-blind verification choices (Options A, B, and C) for instantaneous compiler alignment confirmation.
 
-#### 3. Native Silicon Diagnostic Utility (`conductor_utility.rs`)
+#### 3. Native Silicon Diagnostic Utility (`gtos_conductor_harness.rs`)
 *   **Environment**: Pure, unallocated, bare-metal machine code (`no_std`) fully compiled for target native silicon.
 *   **Targeting Logic**: Statically registered directly inside the forthcoming `gtos_shell.rs` architecture as a permanent system utility.
 *   **Metrics Tracked**: Interrogates physical hardware registers to dynamically display the live status of the linker, mapped system instruments, system chords, and active cross-tier execution pipelines.
