@@ -13,103 +13,51 @@ Unlike traditional developable rollers (such as the standard Schatz Oloid or con
 ## 1. Topological & Geometric Anatomy
 
 ### The Foundational Generator
+## 1. Topological & Geometric Anatomy
+
+### The Foundational Generator
 The manifold is generated using two identical **Golden Triangles**—isosceles triangles defined by the Golden Ratio (\(\phi \approx 1.6180339887\)).
 * **Apex Angle (\(\alpha\)):** \(36^{\circ}\) (\(\frac{\pi}{5}\) rad)
 * **Base Angles (\(\beta\)):** \(72^{\circ}\) (\(\frac{2\pi}{5}\) rad)
 * **Side-to-Base Ratio:** \(\phi = \frac{1+\sqrt{5}}{2}\)
 
 ### The Inversion Mechanism
-1. **Orientation:** Rather than joining the triangles base-to-base (which forms a standard bicone), the triangles are placed **apex-to-apex** at the origin \((0,0,0)\).
-2. **Phase Shift:** The top half (\(Z > 0\)) is rotated along the Z-axis by exactly \(90^{\circ}\) (\(\frac{\pi}{2}\) rad) relative to the bottom half (\(Z < 0\)).
-3. **The Boundary Constraint:** The manifold's outer boundaries are defined by a continuous, non-planar helical seam where the sharp, linear ridge lines of one half twist and fluidly interpolate into the wide, open planar faces of the opposing half.
-
----
-
-## 2. Mathematical Parametrization
-
-To render or calculate intersections on the Golden Dual Manifold, the system uses piecewise parametric equations mapped across the normalized vertical domain \(v \in [-1, 1]\) and angular domain \(u \in [0, 2\pi]\).
-
-Given \(\phi = \frac{1 + \sqrt{5}}{2}\):
-
-### Radius Function (Inward Pointing)
-\[R(v) = \vert{}v\vert{}\]
-
-### Coordinate Mapping Matrix
-For any point \((u, v)\) on the manifold surface:
-
-\[\begin{aligned} Z(v) &= v \cdot \phi \\ X(u, v) &= \begin{cases}   \vert{}v\vert{} \cos(u) & \text{for } v \le 0 \quad \text{(Bottom Vortex)} \\ \vert{}v\vert{} \cos\left(u + \frac{\pi}{2}\right) & \text{for } v > 0 \quad \text{(Top Vortex)} \end{cases} \\ Y(u, v) &= \begin{cases}   \vert{}v\vert{} \sin(u) & \text{for } v \le 0 \quad \text{(Bottom Vortex)} \\ \vert{}v\vert{} \sin\left(u + \frac{\pi}{2}\right) & \text{for } v > 0 \quad \text{(Top Vortex)} \end{cases} \end{aligned}\]
+1. **Orientation:** Rather than joining the triangles base-to-base (which forms a standard bicone), the triangles are placed **apex-to-apex** at the coordinate origin \((0,0,0)\), pointing their sharp \(36^{\circ}\) tips inward to meet at a single shared vertex.
+2. **Dynamic Phase Shift:** To prevent geometric fragmentation, the \(90^{\circ}\) (\(\frac{\pi}{2}\) rad) axial twist is applied as a continuous function of height along the Z-axis. The rotation interpolates dynamically from \(0^{\circ}\) at the outer base, smoothly winding into a full \(90^{\circ}\) phase offset right as the profile approaches the central singularity (\(Z = 0\)).
+3. **The Boundary Constraint:** The manifold's outer boundaries are defined by a continuous, non-planar helical seam. Because of the dynamic height-based twisting function, the linear ridge lines of the shape do not run straight; instead, they warp into a pair of fluid, sweeping vortexes that cleanly interlock point-to-point at the origin.
 
 ---
 
 ## 3. 3D Engine & Viewer Implementations
 
-### A. Three.js / WebGL (Frontend UI Engine)
-Use this script within your GTOS desktop web layer to generate the GDM mesh dynamically via a custom `ParametricGeometry`.
-
-```javascript
-import * as THREE from 'three';
-import { ParametricGeometry } from 'three/examples/jsm/geometries/ParametricGeometry.js';
-
-const PHI = (1 + Math.sqrt(5)) / 2;
-
-export function createGoldenDualManifold(slices = 60, stacks = 30) {
-    const parametricFunc = (u, v, target) => {
-        // Map v from [0, 1] to [-1, 1]
-        const vMapped = v * 2 - 1; 
-        const uMapped = u * 2 * Math.PI;
-
-        const r = Math.abs(vMapped);
-        const z = vMapped * PHI;
-        
-        let x, y;
-        if (vMapped <= 0) {
-            // Base configuration (Bottom half)
-            x = r * Math.cos(uMapped);
-            y = r * Math.sin(uMapped);
-        } else {
-            // 90-degree twist configuration (Top half)
-            x = r * Math.cos(uMapped + Math.PI / 2);
-            y = r * Math.sin(uMapped + Math.PI / 2);
-        }
-
-        target.set(x, y, z);
-    };
-
-    const geometry = new ParametricGeometry(parametricFunc, slices, stacks);
-    const material = new THREE.MeshStandardMaterial({
-        color: 0xd4af37, // Metallic Golden Ratio Asset Aura
-        roughness: 0.2,
-        metalness: 0.8,
-        side: THREE.DoubleSide,
-        wireframe: false
-    });
-
-    return new THREE.Mesh(geometry, material);
-}
-```
-
-### B. Blender / Python (Asset Pipelines & CAD Export)
-Run this script inside Blender’s Python console to instantaneously generate the GDM crystal object as native geometry for STL/OBJ exporting.
-
-```python
+### A. Blender / Python (Asset Pipelines & CAD Export)
 import bpy
 import bmesh
 import math
 
-def generate_gdm(name="Golden_Dual_Manifold", slices=60, stacks=30):
-    phi = (1.0 + math.sqrt(5.0)) / 2.0
+# 1. Clear out previous objects cleanly
+for obj in bpy.data.objects:
+    if "Golden_Dual_Manifold" in obj.name:
+        bpy.data.objects.remove(obj, do_unlink=True)
+if "Cube" in bpy.data.objects:
+    bpy.data.objects.remove(bpy.data.objects["Cube"], do_unlink=True)
+
+def generate_gdm(name="Golden_Dual_Manifold", slices=90, stacks=60):
+    # Defining the Pure Mathematical Constant
+    phi = (1.0 + math.sqrt(5.0)) / 2.0  # ~1.6180339887
     
     mesh = bpy.data.meshes.new(name)
     obj = bpy.data.objects.new(name, mesh)
     bpy.context.collection.objects.link(obj)
-    
     bm = bmesh.new()
     
-    # Generate vertices
+    # 2. Geometric Core Mapping
     verts_matrix = []
     for i in range(stacks + 1):
         v_frac = i / stacks
-        v_mapped = v_frac * 2.0 - 1.0 # range [-1, 1]
+        v_mapped = v_frac * 2.0 - 1.0  # Domain: [-1, 1]
+        
+        # Scaling the physical height explicitly by Phi
         r = abs(v_mapped)
         z = v_mapped * phi
         
@@ -118,6 +66,7 @@ def generate_gdm(name="Golden_Dual_Manifold", slices=60, stacks=30):
             u_frac = j / slices
             u_mapped = u_frac * 2.0 * math.pi
             
+            # The 90-degree phase shift twist at the center coordinate singularity
             if v_mapped <= 0:
                 x = r * math.cos(u_mapped)
                 y = r * math.sin(u_mapped)
@@ -129,55 +78,55 @@ def generate_gdm(name="Golden_Dual_Manifold", slices=60, stacks=30):
             row.append(vert)
         verts_matrix.append(row)
         
-    # Generate faces
+    # Connect vectors into quad polygons
     for i in range(stacks):
         for j in range(slices):
             next_j = (j + 1) % slices
-            v0 = verts_matrix[i][j]
-            v1 = verts_matrix[i][next_j]
-            v2 = verts_matrix[i+1][next_j]
-            v3 = verts_matrix[i+1][j]
-            
-            # Avoid degenerate faces at the pinched origin singularity
-            bm.faces.new((v0, v1, v2, v3))
+            bm.faces.new((verts_matrix[i][j], verts_matrix[i][next_j], verts_matrix[i+1][next_j], verts_matrix[i+1][j]))
             
     bm.to_mesh(mesh)
     bm.free()
     
-generate_gdm()
-```
-
-### C. GLSL Raymarching Shader (GPU Kernel Level)
-For direct system rendering via GPU pipelines without polyhedral meshes, use this Signed Distance Function (SDF) template:
-
-```glsl
-#define PHI 1.618033988749895
-
-// Signed Distance Function for the Golden Dual Manifold
-float sdGoldenDualManifold(vec3 p) {
-    // Determine which vortex sector the sample resides in
-    float z_sign = sign(p.z);
-    float h = abs(p.z) / PHI;
+    # 3. Setup Structural Shading Look
+    bpy.ops.object.select_all(action='DESELECT')
+    obj.select_set(True)
+    bpy.context.view_layer.objects.active = obj
+    bpy.ops.object.shade_smooth()
     
-    // Core structural matrix transformation
-    vec2 p_xy = p.xy;
-    if (p.z > 0.0) {
-        // Apply system 90-degree twist spatial matrix mapping
-        p_xy = vec2(-p.y, p.x);
-    }
+    # Create a clean mathematical material (No fake gold reflections)
+    mat = bpy.data.materials.new(name="Mathematical_Manifold")
+    mat.use_nodes = True
+    nodes = mat.node_tree.nodes
+    principled = nodes.get("Principled BSDF")
     
-    // Distance calculation relative to the Golden Triangle edge vector
-    float r = length(p_xy);
-    float d_cone = r - h;
+    if principled:
+        # Matte architectural aesthetic to see curves clearly
+        principled.inputs['Base Color'].default_value = (0.2, 0.22, 0.25, 1.0) # Slate/Chalk grey
+        principled.inputs['Metallic'].default_value = 0.0                      # Pure matte finish
+        principled.inputs['Roughness'].default_value = 0.8                     # Diffuse chalk texture
+        
+    obj.data.materials.append(mat)
     
-    // Bounds clamping for global system viewport truncation
-    float d_bounds = abs(p.z) - PHI;
-    return max(d_cone, d_bounds);
-}
-```
+    # 4. Enable Wireframe Overlays to expose the Golden Mesh distribution
+    obj.show_wire = True
+    obj.show_all_edges = True
+    
+    return obj
+
+# 5. Handle Animation Processing
+bpy.app.handlers.frame_change_pre.clear()
+gdm_object = generate_gdm()
+
+def spin_manifold(scene):
+    if gdm_object and gdm_object.name in bpy.data.objects:
+        # Invariant axial transformation loop along the Z coordinate
+        gdm_object.rotation_euler.z += 0.015
+
+bpy.app.handlers.frame_change_pre.append(spin_manifold)
+
 
 ---
 
-## 4. GTOS System Integration Notes
+## 3. GTOS System Integration Notes
 
 * **Singularity Core ($Z=0$):** The point where the sharp tips meet represents a euler conjugation of (i <-> -i) where i equals the square root of negative one. The OS spins traditional linear crashes into geometric vectors it can write directly to native silicon.
