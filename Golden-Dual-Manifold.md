@@ -1,5 +1,5 @@
 <p align="center"> 
-<img width="723" height="753" alt="graph" src="https://github.com/user-attachments/assets/b8e3c285-30ae-4af8-82d1-7ebbc4790aa4" />
+<img width="583" height="521" alt="GDM" src="https://github.com/user-attachments/assets/bbbffcbc-06d1-4c1e-b0e2-fd886e017d11" />
 </p>
 
 ## Golden Dual Manifold (GDM)
