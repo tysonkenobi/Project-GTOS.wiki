@@ -84,7 +84,7 @@ ___
 # GT-OS Phase 10 Roadmap
 
 ## Phase 10: Bare-Metal Kernel Execution & Assembly Bootloader
-**Status**: 44% In progress
+**Status**: 55% In progress
 **Target Architecture**: `x86_64-unknown-none`
 **Mandatory Checkpoint**: QEMU Virtual Motherboard Simulation
 
@@ -125,25 +125,30 @@ ___
 ### [ ] 10.5: The Universal Instrument Framework & Plug-and-Play Architecture
 * **Goal**: Standardize all external peripheral interfaces (audio, video, robotics, artificial intelligence) as structural variants of the core Modulator pipeline to eliminate duplicate decoding logic.
 * **Implementation Steps**:
-  1. `10.5.1 gtos-instrument-acoustic`: Pin raw microphone DMA address boundaries directly to the non-linear $1/\phi^2$ compression voids to transform vocal frequencies into native tokens.
-  2. `10.5.2 gtos-instrument-intelligence`: Map localized, un-bloated large language model parameter layers straight to target silicon memory cell arrays for bare-metal hardware text-weight streaming.
-  3. `10.5.3 gtos-instrument-robotics`: Channel real-time 3-axis FFI coordinate vectors directly out to physical laptop actuation hardware pins to control physical voltage feedback loops.
+  1. `10.5.1 gtos-instrument-motherboard`: Implement direct x86 configuration ports (`0xCF8`/`0xCFC`) inline assembly loops to sweep the physical PCI buses and map the baseline layout topology [Instrument 0x04].
+  2. `10.5.2 gtos-instrument-acoustic`: Pin raw microphone DMA address boundaries directly to the non-linear $1/\phi^2$ compression voids to transform vocal frequencies and studio waveforms into native tokens [Instrument 0x02].
+  3. `10.5.3 gtos-instrument-intelligence`: Map localized, un-bloated large language model parameter layers alongside Project GIO instability metrics directly to target silicon memory cell arrays for bare-metal hardware text-weight streaming [Instrument 0x03].
+  4. `10.5.3.1 QEMU Checkpoint 1`: Creation of apps/gtos_core_shell.rs here for testing of core 4 instruments (modulator, motherboard, acoustic, and ai bridge)
+  5. `10.5.4 gtos-instrument-vision`: Map raw spatiotemporal camera sensor arrays, lens telemetry, and spatial coordinate tracking bytes into lean 24-byte FFI hardware streams [Instrument 0x05].
+  6. `10.5.5 gtos-instrument-biometrics`: Remap secure invariant pulse registers, iris profiles, and cryptographic fingerprint signatures into rigid geometric hardware chords [Instrument 0x06].
+  7. `10.5.6 gtos-instrument-robotics`: Map 3-axis physical voltage feedback metrics, encoder tick registers, and motor step drivers straight to physical hardware pins [Instrument 0x07].
+  8. `10.5.7 gtos-instrument-finance`: Ingest raw immutable transaction packets, ledger updates, and blockchain state messages into compressed temporal vector arrays [Instrument 0x08].
 * **Verification Invariant**: Verification that individual hardware instruments function purely as lightweight memory address maps feeding the central geometric transducer.
 
 ### [ ] 10.6: Layer 5 Conversational Shell Interface (`apps/gtos_core_shell.rs`)
 * **Goal**: Construct a multi-layer zero-allocation console viewport serving as the master, unallocated diagnostic steering wheel for the GT-OS platform.
 * **Implementation Steps**:
-  1. Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings.
-  2. Feed active console input selections straight into the central Modulator to format uniform 517-byte chords.
+  1. Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings, using a fixed 256-byte static stack array to isolate typing metrics.
+  2. Automate the boot sequence to force an initial hardware pass via the 10.5.1 Motherboard Instrument, and feed active console input selections straight into the central Modulator to format uniform 517-byte chords as Instrument ID 0x01.
   3. Embed lightweight, native fallback tools (primitive localized mathematical engines and conversational parsing states) to deliver complete local autonomy with zero external network dependencies.
 * **Verification Invariant**: Safe processing of human-machine interaction metrics across the terminal viewport without dynamic heap allocations.
 
 ### [ ] 10.7: Multi-Tier Anti-Drift Verification & Diagnostic Suites
 * **Goal**: Embed the native silicon diagnostic utility directly into the boot console interface, allowing operators to run hardware loop checks on command.
 * **Implementation Steps**:
-  1. Integrate `gtos-conductor-utility` into the shell console interface to interrogate live linking layouts and register maps.
-  2. Force the live rendering of time-varying, clock-scrambled multiple-choice answer sheets (Options A, B, and C) across the screen viewport.
-  3. Establish immediate visual validation keys that cross-verify target execution states against host compiler baselines.
+  1. Integrate `gtos-conductor-utility` and the consolidated `gtos-sysmon-l5` master bus monitor into the shell console interface to interrogate live linking layouts and register maps.
+  2. Execute a mandatory QEMU integration verification pass running the complete 8-instrument suite in parallel to catch drift before unallocated screen writing.
+  3. Force the live rendering of time-varying, clock-scrambled multiple-choice answer sheets (Options A, B, and C) across the screen viewport to cross-verify target execution states against host compiler baselines.
 * **Verification Invariant**: Successful detection of layout drift or unauthorized compiler code mutations via the double-blind cryptographic attestation matrix.
 
 ### [ ] 10.8: Monolithic Rust Kernel Handover
