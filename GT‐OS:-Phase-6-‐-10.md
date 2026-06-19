@@ -128,7 +128,9 @@ ___
   1. [X] `10.5.1 gtos-instrument-motherboard`: Implement direct x86 configuration ports (`0xCF8`/`0xCFC`) inline assembly loops to sweep the physical PCI buses and map the baseline layout topology [Instrument 0x04].
   2. [X] `10.5.2 gtos-instrument-acoustic`: Pin raw microphone DMA address boundaries directly to the non-linear $1/\phi^2$ compression voids to transform vocal frequencies and studio waveforms into native tokens [Instrument 0x02].
   3. [X] `10.5.3 gtos-instrument-intelligence`: Map localized, un-bloated large language model parameter layers alongside Project GIO instability metrics directly to target silicon memory cell arrays for bare-metal hardware text-weight streaming [Instrument 0x03].
-  4. [X] `10.5.3.1 QEMU Checkpoint 1`: Creation of apps/gtos_core_shell.rs here for testing of core 4 instruments (modulator, motherboard, acoustic, and ai bridge)
+  4. [X] `10.5.3.1 QEMU Checkpoint 1`: Establish the standalone `apps/gtos_shell.rs` target to aggregate the first 4-instrument core stack (Modulator, Motherboard, Acoustic, and AI Bridge).
+* **Verification Invariant**: 100% clean cross-compilation pass of the shell target alongside a fault-free, stable virtual motherboard boot displaying the verified system 'GT' signature token.
+
   5. [ ] `10.5.4 gtos-instrument-vision`: Map raw spatiotemporal camera sensor arrays, lens telemetry, and spatial coordinate tracking bytes into lean 24-byte FFI hardware streams [Instrument 0x05].
   6. [ ] `10.5.5 gtos-instrument-biometrics`: Remap secure invariant pulse registers, iris profiles, and cryptographic fingerprint signatures into rigid geometric hardware chords [Instrument 0x06].
   7. [ ] `10.5.6 gtos-instrument-robotics`: Map 3-axis physical voltage feedback metrics, encoder tick registers, and motor step drivers straight to physical hardware pins [Instrument 0x07].
