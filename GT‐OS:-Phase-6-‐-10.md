@@ -132,9 +132,10 @@ ___
 * **Verification Invariant**: 100% clean cross-compilation pass of the shell target alongside a fault-free, stable virtual motherboard boot displaying the verified system 'GT' signature token.
 
   5. [X] `10.5.4 gtos-instrument-vision`: Map raw spatiotemporal camera sensor arrays, lens telemetry, and spatial coordinate tracking bytes into lean 24-byte FFI hardware streams [Instrument 0x05].
-  6. [ ] `10.5.5 gtos-instrument-biometrics`: Remap secure invariant pulse registers, iris profiles, and cryptographic fingerprint signatures into rigid geometric hardware chords [Instrument 0x06].
+  6. [X] `10.5.5 gtos-instrument-biometrics`: Remap secure invariant pulse registers, iris profiles, and cryptographic fingerprint signatures into rigid geometric hardware chords [Instrument 0x06].
   7. [ ] `10.5.6 gtos-instrument-robotics`: Map 3-axis physical voltage feedback metrics, encoder tick registers, and motor step drivers straight to physical hardware pins [Instrument 0x07].
   8. [ ] `10.5.7 gtos-instrument-finance`: Ingest raw immutable transaction packets, ledger updates, and blockchain state messages into compressed temporal vector arrays [Instrument 0x08].
+  9. [ ] `10.5.8 gtos-instrument-comms`: All external comms device management and ingestion, including WiFi, Bluetooth, etc. [Instrument 0x09].
 * **Verification Invariant**: Verification that individual hardware instruments function purely as lightweight memory address maps feeding the central geometric transducer.
 
 ### [ ] 10.6: Layer 5 Conversational Shell Interface (`apps/gtos_core_shell.rs`)
