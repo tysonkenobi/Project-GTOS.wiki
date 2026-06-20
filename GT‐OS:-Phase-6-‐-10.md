@@ -122,7 +122,7 @@ ___
   3. Link the output via the `STEP_MULT` inverse-square scaler into un-copied 24-byte FFI coordinate tensors, wrapping the results into a rigid 36-byte file node seed.
 * **Verification Invariant**: Successful compilation of the application binary target via `cargo check --bin gtos-modulator-core --target=thumbv7em-none-eabihf`.
 
-### [ ] 10.5: The Universal Instrument Framework & Plug-and-Play Architecture
+### [X] 10.5: The Universal Instrument Framework & Plug-and-Play Architecture
 * **Goal**: Standardize all external peripheral interfaces (audio, video, robotics, artificial intelligence) as structural variants of the core Modulator pipeline to eliminate duplicate decoding logic.
 * **Implementation Steps**:
   1. [X] `10.5.1 gtos-instrument-motherboard`: Implement direct x86 configuration ports (`0xCF8`/`0xCFC`) inline assembly loops to sweep the physical PCI buses and map the baseline layout topology [Instrument 0x04].
