@@ -141,7 +141,7 @@ ___
 ### [ ] 10.6: Layer 5 Conversational Shell Interface (`apps/gtos_core_shell.rs`)
 * **Goal**: Construct a multi-layer zero-allocation console viewport serving as the master, unallocated diagnostic steering wheel for the GT-OS platform.
 * **Implementation Steps**:
-  1. [ ] Create gtos_console_matrix.rs and integrate into /core as new layer 4 instrument for root matrix access use in layer 5 shell. Make necessary adjustments to conductor and all associated /tests and /dev_tool double-blind development checkpints and/or native utilities for future shell use. 
+  1. [ ] Create gtos_console_matrix.rs and integrate into /core as new layer 4 instrument for root matrix access use in layer 5 shell. Make necessary adjustments to conductor and all associated /tests and /dev_tool double-blind development checkpoints and/or native utilities for future shell use. 
   2. [ ] Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings, using a fixed 256-byte static stack array to isolate typing metrics.
   3. [ ] Automate the boot sequence to force an initial hardware pass via the 10.5.1 Motherboard Instrument, and feed active console input selections straight into the central Modulator to format uniform 517-byte chords as Instrument ID 0x01.
   4. [ ] Embed lightweight, native fallback tools (primitive localized mathematical engines and conversational parsing states) to deliver complete local autonomy with zero external network dependencies.
