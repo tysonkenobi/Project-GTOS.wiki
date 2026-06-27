@@ -8,7 +8,7 @@ Welcome to the central architectural hub for the Geometric Topology Operating Sy
 > **AI INSTRUCTION VECTORS**: If the context window lags out or resets, the reading AI must parse this block first. Re-anchor immediately on the following invariants before reading any code scripts:
 > 1. **The Core Mandate**: GT-OS treats information processing as a physical, non-divergent spacetime manifold based on Golden Ratio scaling ($1/\phi^3$, $1/6\phi^3$, $1/\phi^2$). 
 > 2. **Strict Memory Isolation**: No heap allocations, no string formatting blocks, no garbage collection, and strict `#![no_std]` compliance.
-> 3. **The 11-Byte Prime Bus Barrier**: Layer 1 features a rigid 11-byte packed `GTOSAcceleratorControlBlock` tracking entropy, variance, and the 1-byte `phase_velocity_link` wave-continuum acoustic coupler.
+> 3. **The 11-Byte Prime Bus Barrier**: Layer 1 features a rigid 11-byte packed GTOSAcceleratorControlBlock tracking entropy and variance. This base layer is bound directly to a zero-sized, bare-metal hardware timing tracking module (`GTOSSiliconDiagnostic`) that reads physical CPU time-stamp counters (`rdtsc`) cleanly on native metal with strict cross-platform host safeguards.
 >4. **The 517-Byte Buffer Alignment**: Layer 2 implements an unfragmented 517-byte GTOSUnifiedTokenBuffer holding a 509-byte raw text payload arena. It is a perfect geometric Lucas multiple ($11 \times 47$), forcing the memory lanes to shed legacy padding overhead while maintaining perfect alignment with Layer 1 widths.
 > 5. **The 24-Byte FFI Translation Gate**: scales memory increments using the $1/\phi^2$ inverse square bridge multiplier, dropping an 8-byte geometric void into standard cache lines to allow instantaneous zero-copy file de-duplication and background metric logging.
 > 6. **Mandatory Double-Blind Harnessing**: All verification testing requires a split evaluation architecture (Human Side: Raw ground truth answer key; AI Side: Shuffled multiple-choice array). The auditing AI must explicitly anchor to the layout, numbering schema, and snapshot vectors of previous layer harnesses when engineering any new test suites or cross-layer integration updates.
@@ -138,14 +138,25 @@ ___
   9. [X] `10.5.8 gtos-instrument-comms`: All external comms device management and ingestion, including WiFi, Bluetooth, etc. [Instrument 0x09].
 * **Verification Invariant**: Verification that individual hardware instruments function purely as lightweight memory address maps feeding the central geometric transducer.
 
-### [ ] 10.6: Layer 5 Conversational Shell Interface (`apps/gtos_core_shell.rs`)
-* **Goal**: Construct a multi-layer zero-allocation console viewport serving as the master, unallocated diagnostic steering wheel for the GT-OS platform.
-* **Implementation Steps**:
-  1. [ ] Create gtos_console_matrix.rs and integrate into /core as new layer 4 instrument for root matrix access use in layer 5 shell. Make necessary adjustments to conductor and all associated /tests and /dev_tool double-blind development checkpoints and/or native utilities for future shell use. 
-  2. [ ] Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings, using a fixed 256-byte static stack array to isolate typing metrics.
-  3. [ ] Automate the boot sequence to force an initial hardware pass via the 10.5.1 Motherboard Instrument, and feed active console input selections straight into the central Modulator to format uniform 517-byte chords as Instrument ID 0x01.
-  4. [ ] Embed lightweight, native fallback tools (primitive localized mathematical engines and conversational parsing states) to deliver complete local autonomy with zero external network dependencies.
-* **Verification Invariant**: Safe processing of human-machine interaction metrics across the terminal viewport without dynamic heap allocations.
+### [x] 10.6: Layer 4 Matrix Consolidation & Telemetry Foundations
+
+- **Goal**: Consolidate loose user-facing and hardware-ingestion pipelines into a clean, unified core module graph, verifying base layers via Tier II unallocated utility tools.
+- **Implementation Steps**:
+    1. [x] **Core Telemetry Integration**: Create `gtos_hw_telemetry.rs` to expose zero-overhead CPU cycle logging directly to the system Conductor loop.
+    2. [x] **Monolithic Crate Links**: Update `core/lib.rs` and `core/gtos_conductor.rs` to route tracking pipelines through a clean, unified crate path instead of raw path hacks.
+    3. [x] **Crate-Level Footprint Assertions**: Insert strict compile-time size matrix safety locks to verify `GTOSSiliconDiagnostic` adds exactly 0 bytes of padding to core data lines.
+    4. [x] **Tier II Utility Testing**: Update and successfully compile `tests/gtos_layer1_harness.rs` on host silicon, executing a clock-scrambled blind state verification game to guarantee 0% metric drift across core layers.
+- **Verification Invariant**: 100% stable host compilation tracking of Layer 1-4 data footprints, with physical timing registers clamping safely to a fixed error state during development dev-checks.
+
+### [ ] 10.6.1: Layer 5 Conversational Shell Interface Execution (apps/gtos_core_shell.rs)
+
+- **Goal**: Construct a multi-layer zero-allocation console viewport serving as the master, unallocated diagnostic steering wheel for the GT-OS platform.
+- **Implementation Steps**:
+    1. [ ] **Namespace Tree Expansion**: Link the remaining 9 unlinked application payloads inside `apps/` to the unified tree namespace, stripping legacy `#![no_std]` and `#![no_main]` internal header blocks.
+    2. [ ] **Typing Metric Isolation**: Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings, using a fixed 256-byte static stack array to isolate typing metrics.
+    3. [ ] **Boot Automation Linkage**: Automate the boot sequence to force an initial hardware pass via the 10.5.1 Motherboard Instrument, and feed active console input selections straight into the central Modulator to format uniform 517-byte chords as Instrument ID 0x01.
+    4. [ ] **Autonomous Parsing Core**: Embed lightweight, native fallback tools (primitive localized mathematical engines and conversational parsing states) to deliver complete local autonomy with zero external network dependencies.
+- **Verification Invariant**: Safe processing of human-machine interaction metrics across the terminal viewport without dynamic heap allocations.
 
 ### [ ] 10.7: Multi-Tier Anti-Drift Verification & Diagnostic Suites
 * **Goal**: Embed the native silicon diagnostic utility directly into the boot console interface, allowing operators to run hardware loop checks on command.
