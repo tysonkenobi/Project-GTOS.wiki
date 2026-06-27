@@ -16,7 +16,7 @@ To maintain a unified architecture across the entire system, all Tier 1 and Tier
 ### Tier 1 Harness Testing (Layers 1–4 Unique)
 
 #### 1. Architectural Scope
-Tier 1 harnesses act as **isolated, targeted simulations** of single physical layers (Layers 1–4). They operate outside the unified system library crate, reaching directly into specific, raw source directories via relative compilation directives. Because these lower layers are mathematically independent, Tier 1 harnesses use a **Single-File Strategy** that runs cleanly on both the host desktop and native silicon.
+Tier 1 harnesses act as **isolated, targeted simulations** of single physical layers (Layers 1–3). They operate outside the unified system library crate, reaching directly into specific, raw source directories via relative compilation directives. Because these lower layers are mathematically independent, Tier 1 harnesses use a **Single-File Strategy** that runs cleanly on both the host desktop and native silicon.
 
 #### 2. Execution & Command Environment
 * **Dual-Engine Support**: Natively compatible with both raw `rustc` and `cargo` host orchestration routes.
@@ -30,7 +30,7 @@ Tier 1 harnesses act as **isolated, targeted simulations** of single physical la
 
 ---
 
-### Tier 2 Harness Testing (Conductor, Modulator, & Instrument Core Architecture)
+### Tier 2 Harness Testing (Layer 4 - 6: Conductor, Modulator, & Instrument Core Architecture)
 
 #### 1. Architectural Scope
 Tier 2 harnesses act as **integrated ecosystem monitors** validating the master orchestration loops (The Conductor), upper-level applications (Layer 5 Modulator and Shell), and peripheral instrument frameworks. Because testing a linking system or an application binary introduces severe host-vs-target symbol collision paradoxes (such as duplicate panic handlers), Tier 2 validation strictly bypasses unified constraints by utilizing an explicitly decoupled **Two-File Strategy Exception Barrier**.
