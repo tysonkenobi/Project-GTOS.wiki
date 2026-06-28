@@ -145,8 +145,9 @@ ___
     1. [x] **Core Telemetry Integration**: Create `gtos_hw_telemetry.rs` to expose zero-overhead CPU cycle logging directly to the system Conductor loop.
     2. [x] **Monolithic Crate Links**: Update `core/lib.rs` and `core/gtos_conductor.rs` to route tracking pipelines through a clean, unified crate path instead of raw path hacks.
     3. [x] **Crate-Level Footprint Assertions**: Insert strict compile-time size matrix safety locks to verify `GTOSSiliconDiagnostic` adds exactly 0 bytes of padding to core data lines.
-    4. [x] **Tier II Utility Testing**: Update and successfully compile `tests/gtos_layer1_harness.rs` on host silicon, executing a clock-scrambled blind state verification game to guarantee 0% metric drift across core layers.
-- **Verification Invariant**: 100% stable host compilation tracking of Layer 1-4 data footprints, with physical timing registers clamping safely to a fixed error state during development dev-checks.
+    4. [x] **Tier II Utility Testing**: Update and successfully compile `tests/gtos_layer4_harness.rs` on host silicon, executing a reasonable compilation success and confirming the ability to be a native silicon utility for the GTOS shell.
+    5. [ ] **Tier II Dev Testing**: Complete shift from multiple dev tests covering conductor, modulator, instruments, shell, etc. into one cohesive `dev_tools/master_tier2_dev_test.rs` that will comprehensively test all the functions (pass/fail) and blind hash matrix game testing requirements for everything from layer 5 down to layer 1, a future `dev_tools/master_tier3_dev_test.rs` will handle the layer 6 software instrumentation developer testing script duties.  In addition, because this comes before shell creation, the shell is currently not accounted for and will be added to the mater tier2 dev test after the shell is completed.
+- **Verification Invariant**: 100% stable code, harness and test execution for all layer 5 and below files excluding the shell, signifying a high likely hood of shell creation success and ease.
 
 ### [ ] 10.6.1: Layer 5 Conversational Shell Interface Execution (apps/gtos_core_shell.rs)
 
