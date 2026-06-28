@@ -142,24 +142,24 @@ ___
 
 - **Goal**: Consolidate loose user-facing and hardware-ingestion pipelines into a clean, unified core module graph, verifying base layers via Tier II unallocated utility tools.
 - **Implementation Steps**:
-    1. [x] **Core Telemetry Integration**: Create `gtos_hw_telemetry.rs` to expose zero-overhead CPU cycle logging directly to the system Conductor loop.
-    2. [x] **Monolithic Crate Links**: Update `core/lib.rs` and `core/gtos_conductor.rs` to route tracking pipelines through a clean, unified crate path instead of raw path hacks.
-    3. [x] **Crate-Level Footprint Assertions**: Insert strict compile-time size matrix safety locks to verify `GTOSSiliconDiagnostic` adds exactly 0 bytes of padding to core data lines.
-    4. [x] **Tier II Utility Testing**: Update and successfully compile `tests/gtos_layer4_harness.rs` on host silicon, executing a reasonable compilation success and confirming the ability to be a native silicon utility for the GTOS shell.
-    5. [ ] **Tier II Dev Testing**: Complete shift from multiple dev tests covering conductor, modulator, instruments, shell, etc. into one cohesive `dev_tools/master_tier2_dev_test.rs` that will comprehensively test all the functions (pass/fail) and blind hash matrix game testing requirements for everything from layer 5 down to layer 1, a future `dev_tools/master_tier3_dev_test.rs` will handle the layer 6 software instrumentation developer testing script duties.  In addition, because this comes before shell creation, the shell is currently not accounted for and will be added to the mater tier2 dev test after the shell is completed.
+    1. [x] **10.6.1 Core Telemetry Integration**: Create `gtos_hw_telemetry.rs` to expose zero-overhead CPU cycle logging directly to the system Conductor loop.
+    2. [x] **10.6.2 Monolithic Crate Links**: Update `core/lib.rs` and `core/gtos_conductor.rs` to route tracking pipelines through a clean, unified crate path instead of raw path hacks.
+    3. [x] **10.6.3 Crate-Level Footprint Assertions**: Insert strict compile-time size matrix safety locks to verify `GTOSSiliconDiagnostic` adds exactly 0 bytes of padding to core data lines.
+    4. [x] **10.6.4 Tier II Utility Testing**: Update and successfully compile `tests/gtos_layer4_harness.rs` on host silicon, executing a reasonable compilation success and confirming the ability to be a native silicon utility for the GTOS shell.
+    5. [ ] **10.6.5 Tier II Dev Testing**: Complete shift from multiple dev tests covering conductor, modulator, instruments, shell, etc. into one cohesive `dev_tools/master_tier2_dev_test.rs` that will comprehensively test all the functions (pass/fail) and blind hash matrix game testing requirements for everything from layer 5 down to layer 1, a future `dev_tools/master_tier3_dev_test.rs` will handle the layer 6 software instrumentation developer testing script duties.  In addition, because this comes before shell creation, the shell is currently not accounted for and will be added to the mater tier2 dev test after the shell is completed.
 - **Verification Invariant**: 100% stable code, harness and test execution for all layer 5 and below files excluding the shell, signifying a high likely hood of shell creation success and ease.
 
-### [ ] 10.6.1: Layer 5 Conversational Shell Interface Execution (apps/gtos_core_shell.rs)
+### [ ] 10.7: Layer 5 Conversational Shell Interface Execution (apps/gtos_core_shell.rs)
 
 - **Goal**: Construct a multi-layer zero-allocation console viewport serving as the master, unallocated diagnostic steering wheel for the GT-OS platform.
 - **Implementation Steps**:
-    1. [ ] **Namespace Tree Expansion**: Link the remaining 9 unlinked application payloads inside `apps/` to the unified tree namespace, stripping legacy `#![no_std]` and `#![no_main]` internal header blocks.
-    2. [ ] **Typing Metric Isolation**: Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings, using a fixed 256-byte static stack array to isolate typing metrics.
-    3. [ ] **Boot Automation Linkage**: Automate the boot sequence to force an initial hardware pass via the 10.5.1 Motherboard Instrument, and feed active console input selections straight into the central Modulator to format uniform 517-byte chords as Instrument ID 0x01.
-    4. [ ] **Autonomous Parsing Core**: Embed lightweight, native fallback tools (primitive localized mathematical engines and conversational parsing states) to deliver complete local autonomy with zero external network dependencies.
+    1. [ ] **10.7.1 Namespace Tree Expansion**: Link the remaining 9 unlinked application payloads inside `apps/` to the unified tree namespace, stripping legacy `#![no_std]` and `#![no_main]` internal header blocks.
+    2. [ ] **10.7.2 Typing Metric Isolation**: Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings, using a fixed 256-byte static stack array to isolate typing metrics.
+    3. [ ] **10.7.3 Boot Automation Linkage**: Automate the boot sequence to force an initial hardware pass via the 10.5.1 Motherboard Instrument, and feed active console input selections straight into the central Modulator to format uniform 517-byte chords as Instrument ID 0x01.
+    4. [ ] **10.7.4 Autonomous Parsing Core**: Embed lightweight, native fallback tools (primitive localized mathematical engines and conversational parsing states) to deliver complete local autonomy with zero external network dependencies.
 - **Verification Invariant**: Safe processing of human-machine interaction metrics across the terminal viewport without dynamic heap allocations.
 
-### [ ] 10.7: Multi-Tier Anti-Drift Verification & Diagnostic Suites
+### [ ] 10.8: Multi-Tier Anti-Drift Verification & Diagnostic Suites
 * **Goal**: Embed the native silicon diagnostic utility directly into the boot console interface, allowing operators to run hardware loop checks on command.
 * **Implementation Steps**:
   1. Integrate `gtos-conductor-utility` and the consolidated `gtos-sysmon-l5` master bus monitor into the shell console interface to interrogate live linking layouts and register maps.
@@ -167,7 +167,7 @@ ___
   3. Force the live rendering of time-varying, clock-scrambled multiple-choice answer sheets (Options A, B, and C) across the screen viewport to cross-verify target execution states against host compiler baselines.
 * **Verification Invariant**: Successful detection of layout drift or unauthorized compiler code mutations via the double-blind cryptographic attestation matrix.
 
-### [ ] 10.8: Monolithic Rust Kernel Handover
+### [ ] 10.9: Monolithic Rust Kernel Handover
 * **Goal**: Execute a far-jump machine instruction from the assembly space straight into the freestanding `_start` entry point of the compiled Rust library.
 * **Implementation Steps**:
   1. Locate the compiled static binary within memory space addresses.
@@ -175,7 +175,7 @@ ___
   3. Initialize the Interrupt Descriptor Table (IDT) to restore keyboard and timer edge actuation.
 * **Verification Invariant**: Execution of the Master Monolithic Runtime loop (`core/gtos_conductor.rs`) natively on virtual silicon.
 
-### [ ] 10.9: Milestone Event: "Hello Computer" Conversational Boot State
+### [ ] 11.0: Milestone Event: "Hello Computer" Conversational Boot State
 * **Goal**: Write alphanumeric characters and process complex tools straight to the physical laptop monitor or QEMU simulation without an underlying operating system window manager.
 * **Implementation Steps**:
   1. Hardcode a safe pointer directly to the VGA text-mode memory-mapped I/O boundary address (`0xB8000`).
