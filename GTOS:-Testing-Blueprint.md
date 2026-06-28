@@ -31,29 +31,34 @@ Tier 1 harnesses act as **isolated, targeted simulations** of single physical la
 ---
 
 ### Tier 2 Harness Testing (Layer 4-5: Ingestion Matrix & HW Instruments)
-*   **Scope**: Validates Layer 4 (Console Matrix/Token Bridge) and Layer 5 (Modulator/Motherboard) using a Two-File Strategy to prevent symbol collisions.
-*   **Host (`[target]_dev_test.rs`)**: Uses `std` on the host to simulate and stress-test new commands, pipeline logic, and structural constraints.
-*   **Native (`gtos_[target]_harness.rs`)**: A `no_std`, `[[bin]]` target for `x86_64-unknown-none`, acting as a permanent system monitor (`gtos-sysmon-l4`/`l5`) that verifies live hardware register and clock synchronization, outputting directly to the GUI or VGA memory.
+*   **Scope**: Validates Layer 4 (Console Matrix/Token Bridge/Robot Driver/Conductor) and Layer 5 (Modulator/Motherboard/Robot Interface/Shell) using a Two-File Strategy to prevent symbol collisions.
+*   **Host (`master_tier2_dev_test.rs`)**:
+    - **Environment**: Built for the local development host (Mac/Linux) using the standard library (`std`) and executed standalone via raw `rustc` or `cargo test` orchestration routes.
+     - **Targeting Logic**: Acts as a comprehensive, singular validation pipeline that completely replaces fragmented individual component tests to audit all subsystem operations spanning from Layer 5 down to Layer 1. 
+     - **Metrics Tracked**: Evaluates pass/fail execution states across all underlying HAL drivers, maps core register constraints, validates mathematical transformation accuracy, and verifies system compliance prior to bare-metal compilation.
+     - **Output Path**: Streams real-time diagnostic arrays directly to the host terminal monitor workspace.
+     - **Anti-Drift Lock**: Powers an advanced blind hash matrix game testing requirement. It renders time-varying, clock-scrambled multiple-choice options (Options A, B, and C) to enforce a strict double-blind cryptographic attestation matrix against baseline compiler profiles.
 
-####NOTES:
-
-Tier 2 harnesses act as **integrated ecosystem monitors** validating the master orchestration loops (The Conductor), upper-level applications (Layer 5 Modulator and Shell), and hardware associated instrument frameworks. Because testing a linking system or an application binary introduces severe host-vs-target symbol collision paradoxes (such as duplicate panic handlers), Tier 2 validation strictly bypasses unified constraints by utilizing an explicitly decoupled **Two-File Strategy Exception Barrier**.
-
-Host Development Harness (`[target]_dev_test.rs`)
-* **Environment**: Built for the local development host (Mac/Linux) using the standard library (`std`) and executed standalone via raw `rustc`.
-* **Targeting Logic**: Employs token/string parsing, mock linking structures, or isolated mathematical simulation blocks to scan and stress-test new commands, instrument pipelines, and modular components before bare-metal compilation occurs.
-* **Metrics Tracked**: Validates that all newly added structural symbols resolve perfectly, checks for overlapping section assignments, catches layout constraint violations, and mathematically calculates functional data transformations.
-* **Output Path**: Streams data straight to the host terminal monitor, rendering the standard anti-drift double-blind verification choices (Options A, B, and C) for instantaneous compiler alignment confirmation.
-
-#### 3. Native Silicon Diagnostic Utility (`gtos_[target]_harness.rs`)
-* **Environment**: Pure, unallocated, bare-metal machine code (`no_std`, `no_main`) compiled as a parallel application binary target (`[[bin]]`) for native silicon.
-* **Targeting Logic**: Statically registered directly inside the `Cargo.toml` target graph as a permanent system monitor utility for the core shell environment and inter-unit robotics validation.
-* **Metrics Tracked**: Interrogates physical hardware registers, live master clock cycle increments, and multi-layer pipeline scheduling synchronization to ensure system chords execute without latency or memory leaks.
-* **Output Path**: Completely bypasses host terminal macros. It pipes its evaluation states directly to the GT-OS Shell GUI reporting engine or unallocated writing boundaries (such as VGA text-mode memory spaces).
-* **Anti-Drift Lock**: Generates a hardware-level mathematical state fingerprint from live silicon. If code changes induce logical or positional drift, the resulting mismatch between the live silicon fingerprint and the baseline baseline signals an immediate drift error.
+*   **Native Silicon Diagnostic Utility (`gtos_layer4_harness.rs`, `gtos_layer5_harness.rs`)**:
+    - **Environment**: Pure, unallocated, bare-metal machine code (`no_std`, `no_main`) compiled as a parallel application binary target (`[[bin]]`) for native silicon.
+    - **Targeting Logic**: Statically registered directly inside the `Cargo.toml` target graph as a permanent system monitor utility for the core shell environment and inter-unit robotics validation.
+    - **Metrics Tracked**: Interrogates physical hardware registers, live master clock cycle increments, and multi-layer pipeline scheduling synchronization to ensure system chords execute without latency or memory leaks.
+    - **Output Path**: Completely bypasses host terminal macros. It pipes its evaluation states directly to the GT-OS Shell GUI reporting engine or unallocated writing boundaries (such as VGA text-mode memory spaces).
+    - **Anti-Drift Lock**: Generates a hardware-level mathematical state fingerprint from live silicon. If code changes induce logical or positional drift, the resulting mismatch between the live silicon fingerprint and the baseline baseline signals an immediate drift error.
 
 ---
 
 ### Tier 3 Harness Testing (Layer 6: Virtual Processing Deck Apps)
-*   **Scope**: Validates User-Space Software (Biometrics, Comms, Finance, Vision, AI Bridge) to ensure high-level abstractions conform to rigid constraints.
-*   **Execution**: Conducted via `dev_tools/software_deck_test.rs` on the host, auditing 517-byte buffer alignment, cryptographic signatures, and FFI translation gate integrity.
+*   **Scope**: Validates User-Space Software (Biometrics, Comms, Finance, Vision, AI Bridge) to ensure high-level abstractions conform to rigid constraints. Also will cover future software instrument testing and diagnostic.
+*   **Host**: Conducted via `dev_tools/master_tier3_dev_test.rs` on the host, auditing 517-byte buffer alignment, cryptographic signatures, and FFI translation gate integrity, including necessary function pass/fail and blind matrix requirements.
+*   **Native Silicon Utility Harness**: Conducted via `test/gtos_layer6_harness.rs` ,the compilable native silicon utility for GTOS shell use that monitors layer 6 instrumentation, including necessary internal function pass/fail and blind matrix requirements.
+
+#### Host Master Tier 3 Developer Test Suite (`dev_tools/master_tier3_dev_test.rs`)
+
+- **Environment**: Built for the local development host (Mac/Linux) using the standard library (`std`) to safely isolate and audit user-space software layers prior to unallocated target execution.
+- **Targeting Logic**: Assumes complete developer testing script duties for Layer 6 virtual processing deck applications, evaluating the consolidated high-level abstraction layers (Biometrics, Comms, Finance, Vision, and AI Bridge).
+- **Metrics Tracked**: Enforces the rigid 517-byte buffer alignment constraints, verifies cryptographic signature matrices, audits FFI translation gate integrity, and checks geometric Lucas multiple space-allocation widths.
+- **Output Path**: Relies on standard host system macros to pipe evaluation logs and high-level coordinate transformations directly to the developer terminal.
+- **Anti-Drift Lock**: Implements a dedicated high-level multi-choice blind token hash matching scheme, validating that high-dimensional application parameter arrays perfectly align with the underlying kernel coordinate tensor baselines.
+
+#### Native Silicon Diagnostic Utility (`gtos_layer6_harness.rs`) - UNDER CONSTRUCTION, SEE PREVIOUS HARNESS REQUIREMENT DEFINITIONS.
