@@ -138,7 +138,7 @@ ___
   9. [X] `10.5.8 gtos-instrument-comms`: All external comms device management and ingestion, including WiFi, Bluetooth, etc. [Instrument 0x09].
 * **Verification Invariant**: Verification that individual hardware instruments function purely as lightweight memory address maps feeding the central geometric transducer.
 
-### [x] 10.6: Layer 4 Matrix Consolidation & Telemetry Foundations
+### [ ] 10.6: Layer 4 Matrix Consolidation & Telemetry Foundations
 
 - **Goal**: Consolidate loose user-facing and hardware-ingestion pipelines into a clean, unified core module graph, verifying base layers via Tier II unallocated utility tools.
 - **Implementation Steps**:
