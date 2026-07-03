@@ -138,7 +138,7 @@ ___
   9. [X] `10.5.8 gtos-instrument-comms`: All external comms device management and ingestion, including WiFi, Bluetooth, etc. [Instrument 0x09].
 * **Verification Invariant**: Verification that individual hardware instruments function purely as lightweight memory address maps feeding the central geometric transducer.
 
-### [ ] 10.6: Layer 4 Matrix Consolidation & Telemetry Foundations
+### [X] 10.6: Layer 4 Matrix Consolidation & Telemetry Foundations
 
 - **Goal**: Consolidate loose user-facing and hardware-ingestion pipelines into a clean, unified core module graph, verifying base layers via Tier II unallocated utility tools.
 - **Implementation Steps**:
@@ -153,7 +153,7 @@ ___
 
 - **Goal**: Construct a multi-layer zero-allocation console viewport serving as the master, unallocated diagnostic steering wheel for the GT-OS platform.
 - **Implementation Steps**:
-    1. [ ] `10.7.1 Namespace Tree Expansion:` Link the remaining 9 unlinked application payloads inside `apps/` to the unified tree namespace, stripping legacy `#![no_std]` and `#![no_main]` internal header blocks.
+    1. [X] `10.7.1 Namespace Tree Expansion:` Link the remaining 9 unlinked application payloads inside `apps/` to the unified tree namespace, stripping legacy `#![no_std]` and `#![no_main]` internal header blocks.
     2. [ ] `10.7.2 Typing Metric Isolation:` Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings, using a fixed 256-byte static stack array to isolate typing metrics.
     3. [ ] `10.7.3 Boot Automation Linkage:` Automate the boot sequence to force an initial hardware pass via the 10.5.1 Motherboard Instrument, and feed active console input selections straight into the central Modulator to format uniform 517-byte chords as Instrument ID 0x01.
     4. [ ] `10.7.4 Autonomous Parsing Core:` Embed lightweight, native fallback tools (primitive localized mathematical engines and conversational parsing states) to deliver complete local autonomy with zero external network dependencies.
