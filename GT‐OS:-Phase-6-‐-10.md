@@ -162,10 +162,11 @@ ___
 ### [ ] 10.8: Multi-Tier Anti-Drift Verification & Diagnostic Suites
 * **Goal**: Embed the native silicon diagnostic utility directly into the boot console interface, allowing operators to run hardware loop checks on command.
 * **Implementation Steps**:
-  1. Integrate `gtos-conductor-utility` and the consolidated `gtos-sysmon-l5` master bus monitor into the shell console interface to interrogate live linking layouts and register maps.
-  2. Execute a mandatory QEMU integration verification pass running the complete 8-instrument suite in parallel to catch drift before unallocated screen writing.
-  3. Force the live rendering of time-varying, clock-scrambled multiple-choice answer sheets (Options A, B, and C) across the screen viewport to cross-verify target execution states against host compiler baselines.
-* **Verification Invariant**: Successful detection of layout drift or unauthorized compiler code mutations via the double-blind cryptographic attestation matrix.
+  1. [ ] `10.8.1 Layer 4 Harness Shell Integration:` Update the Layer 4 Harness (/tests/gtos_layer4_harness.rs) `gtos-sysmon-l4` to account for the completed gtos_shell.rs and ensure it targets the layer 4 artifacts and console matrix (gtos_robot_driver.rs, gtos_token_bridge.rs, gtos_console_matrix.rs) and meets the testing requirements for its shell utility status.
+  2. [ ] `10.8.2 Integrate Conductor/Modulator/Layer 5 utilities:` Including the `gtos-conductor-utility` and the consolidated `gtos-sysmon-l5` master bus monitor into the shell console interface to interrogate live linking layouts and register maps. As well address any consolodation across layer 4 and layer 5, conductor and modulator harnessing as needed.
+  3. [ ] `10.8.3 Execute a mandatory QEMU integration:` Accomplish verification pass running the complete 8-instrument suite in parallel to catch drift before unallocated screen writing.
+  4. [ ] '10.8.4 Force the live rendering:` Utlizing the shell to access the harness utilities, display diagnostics of time-varying, clock-scrambled multiple-choice answer sheets (Options A, B, and C) across the screen viewport to cross-verify target execution states against host compiler baselines. Must be able to display both only the multi choice answer, and key seperately, simulating a robotic display of either.
+* **Verification Invariant**: Successful detection of layout drift or unauthorized compiler code mutations via the double-blind cryptographic attestation matrix in a QEMU simulation.
 
 ### [ ] 10.9: Monolithic Rust Kernel Handover
 * **Goal**: Execute a far-jump machine instruction from the assembly space straight into the freestanding `_start` entry point of the compiled Rust library.
