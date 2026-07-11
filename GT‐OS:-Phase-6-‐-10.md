@@ -151,15 +151,20 @@ ___
 
 ### [ ] 10.7: Layer 5 Conversational Shell Interface Execution (apps/gtos_core_shell.rs)
 
-- **Goal**: Construct a multi-layer zero-allocation console viewport serving as the master, unallocated diagnostic steering wheel for the GT-OS platform.
+- **Goal**: Implement a zero-allocation, 47-byte aligned console viewport, replacing the legacy 36-byte structure with a rigid \(L_{8}\) Lucas invariant across all layer interfaces.
 - **Implementation Steps**:
     1. [X] `10.7.1 Namespace Tree Expansion:` Link the remaining 9 unlinked application payloads inside `apps/` to the unified tree namespace, stripping legacy `#![no_std]` and `#![no_main]` internal header blocks.
     2. [X] `10.7.2 Typing Metric Isolation:` Map direct memory connections to physical keyboard frames, UART serial registers, or virtual execution container input rings, using a fixed 256-byte static stack array to isolate typing metrics.
     3. [X] `10.7.3 Boot Automation Linkage:` Automate the boot sequence to force an initial hardware pass via the 10.5.1 Motherboard Instrument, and feed active console input selections straight into the central Modulator to format uniform 517-byte chords as Instrument ID 0x01.
     4. [X] `10.7.4 Autonomous Parsing Core:` Embed lightweight, native fallback tools (primitive localized mathematical engines and conversational parsing states) to deliver complete local autonomy with zero external network dependencies.
-    5. [ ] `10.7.5 Frame Buffer Memory Safety Refactor:` Eliminate overlapping memory undefined behavior inside the screen layout scrolling routines by switching to safe, non-destructive memory-move operations (core::ptr::copy), enforcing strict line-by-line bounding offsets to prevent left margin coordinate corruption and marquee text bleed-through.
+    5. [ ] `10.7.5 Frame Buffer & Structural Alignment Refactor (47-Byte \(L_{8}\)):` 
+       - [ ] `10.7.5.1` Memory Safety: Eliminate undefined behavior in screen scrolling by adopting core::ptr::copy with strict bounds checking.
+       - [ ] `10.7.5.2` Layout Redefinition: Update GTOSFileNodeSeed in core/gtos_kernel_main.rs to 47 bytes by optimizing the manifold_domain enum, adding parent_hash, and updating padding.
+       - [ ] `10.7.5.3` FFI Bridge Correction: Re-align cast_bytes_to_vector_struct in core/gtos_ffi_bridge.rs for 47-byte block processing.
+       - [ ] `10.7.5.4` Stride Adjustments: Update pointer arithmetic in core/gtos_token_bridge.rs and core/gtos_conductor.rs to reflect the 47-byte stride.
+       - [ ] `10.7.5.5` Token Alignment: Update boot sequences (_start) and file creation to utilize the 47-byte structure and new API.
 
-- **Verification Invariant**: Safe processing of human-machine interaction metrics across the terminal viewport without dynamic heap allocations.
+- **Verification Invariant**: Confirmed 100% zero-warning compilation with strict adherence to 47-byte (\(L_{8}\)) and 517-byte (\(11 \times 47\)) Lucas sequence invariants.
 
 ### [ ] 10.8: Multi-Tier Anti-Drift Verification & Diagnostic Suites
 * **Goal**: Embed the native silicon diagnostic utility directly into the boot console interface, allowing operators to run hardware loop checks on command.
@@ -167,7 +172,7 @@ ___
   1. [ ] `10.8.1 Layer 4 Harness Shell Integration:` Update the Layer 4 Harness (/tests/gtos_layer4_harness.rs) `gtos-sysmon-l4` to account for the completed gtos_shell.rs and ensure it targets the layer 4 artifacts and console matrix (gtos_robot_driver.rs, gtos_token_bridge.rs, gtos_console_matrix.rs) and meets the testing requirements for its shell utility status.
   2. [ ] `10.8.2 Integrate Conductor/Modulator/Layer 5 utilities:` Including the `gtos-conductor-utility` and the consolidated `gtos-sysmon-l5` master bus monitor into the shell console interface to interrogate live linking layouts and register maps. As well address any consolodation across layer 4 and layer 5, conductor and modulator harnessing as needed.
   3. [ ] `10.8.3 Execute a mandatory QEMU integration:` Accomplish verification pass running the complete 8-instrument suite in parallel to catch drift before unallocated screen writing.
-  4. [ ] '10.8.4 Force the live rendering:` Utlizing the shell to access the harness utilities, display diagnostics of time-varying, clock-scrambled multiple-choice answer sheets (Options A, B, and C) across the screen viewport to cross-verify target execution states against host compiler baselines. Must be able to display both only the multi choice answer, and key seperately, simulating a robotic display of either.
+  4. [ ] `10.8.4 Force the live rendering:` Utlizing the shell to access the harness utilities, display diagnostics of time-varying, clock-scrambled multiple-choice answer sheets (Options A, B, and C) across the screen viewport to cross-verify target execution states against host compiler baselines. Must be able to display both only the multi choice answer, and key seperately, simulating a robotic display of either.
 * **Verification Invariant**: Successful detection of layout drift or unauthorized compiler code mutations via the double-blind cryptographic attestation matrix in a QEMU simulation.
 
 ### [ ] 10.9: Monolithic Rust Kernel Handover
